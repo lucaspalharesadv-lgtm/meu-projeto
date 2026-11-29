@@ -11,7 +11,7 @@ from fixenc import fix
 SP = os.path.dirname(os.path.abspath(__file__))
 EST = os.path.join(SP, 'estado')
 ENR = json.load(open(os.path.join(SP, 'enrich_cache.json'))) if os.path.exists(os.path.join(SP, 'enrich_cache.json')) else {}
-LOTE = 13     # lote desta rodada: na proxima rodada, troque so este numero (e o texto do LEIA-ME abaixo)
+LOTE = 14     # lote desta rodada: na proxima rodada, troque so este numero (e o texto do LEIA-ME abaixo)
 LOTES = {}   # e-mail -> numero do lote anterior; quem nao esta em nenhum e do lote novo
 for _n in range(1, LOTE):
     _f = os.path.join(EST, f'lote{_n}_emails.json')
