@@ -3,6 +3,13 @@
 
 
 
+
+## 30/11/2026
+
+Diário Oficial dos Municípios de RO (22/11 a 30/11): 12 matérias lidas, nenhuma com indício de credenciamento, chamamento ou contratação de advogado ou assessoria jurídica. Sem falso positivo.
+
+Dativos: nenhum chamamento novo da OAB-RO nem do TJRO em 30 dias. Só reapareceram os editais já conhecidos (TED 001/2025, voluntário; Escritório Corporativo 002/2026 e 005/2026, que não são dativos). Nada a acrescentar ao DATIVOS_OAB_RO.md.
+
 ## 23/11/2026
 
 Diário Oficial dos Municípios de RO (15/11 a 23/11): 18 matérias lidas, nenhuma com indício de credenciamento, chamamento ou contratação de advogado ou assessoria jurídica. Sem falso positivo a descartar.
