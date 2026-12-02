@@ -1,5 +1,33 @@
 [
  {
+  "id": 12948045,
+  "titulo": "Advogado Pleno",
+  "empresa": "Sanchez e Sanchez Sociedade de Advogados",
+  "modalidade": "remote",
+  "cidade": "",
+  "uf": "",
+  "tipo": "vacancy_type_autonomous",
+  "publicada": "2026-12-02",
+  "prazo": "2027-01-25",
+  "link": "https://sanchezadv.gupy.io/job/eyJqb2JJZCI6MTI5NDgwNDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+  "emails": [],
+  "resumo": "Realizar atendimento aos clientes do escritório em demandas diversas, atuando com foco na análise de documentos, elaboração de peças processuais, suporte em negociações e na estruturação de estratégias para maximizar o êxito das causas e na mitigação de riscos, bem como assegurar a conformidade com normas jurídicas, contribuindo para o cumprimento das metas definidas e segurança jurídica, atuando "
+ },
+ {
+  "id": 12954519,
+  "titulo": "Advogado Pleno",
+  "empresa": "Sanchez e Sanchez Sociedade de Advogados",
+  "modalidade": "remote",
+  "cidade": "",
+  "uf": "",
+  "tipo": "vacancy_type_autonomous",
+  "publicada": "2026-12-02",
+  "prazo": "2027-01-26",
+  "link": "https://sanchezadv.gupy.io/job/eyJqb2JJZCI6MTI5NTQ1MTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+  "emails": [],
+  "resumo": "Realizar atendimento aos clientes do escritório em demandas diversas, atuando com foco na análise de documentos, elaboração de peças processuais, suporte em negociações e na estruturação de estratégias para maximizar o êxito das causas e na mitigação de riscos, bem como assegurar a conformidade com normas jurídicas, contribuindo para o cumprimento das metas definidas e segurança jurídica, atuando "
+ },
+ {
   "id": 12967982,
   "titulo": "Advogado(a) Pleno Contencioso Cível e Direito Digital",
   "empresa": "LBCA - Lee, Brock, Camargo Advogados",
@@ -66,20 +94,6 @@
   "publicada": "2026-11-27",
   "prazo": "2027-01-26",
   "link": "https://lbca.gupy.io/job/eyJqb2JJZCI6MTI5NTU3NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-  "emails": [],
-  "resumo": "A LBCA é um escritório full service, formado por profissionais com atuação multidisciplinar, presente nas mais diversas áreas de atividade jurídica empresarial no Brasil.Você já pensou em fazer parte de uma equipe que conta com uma plataforma de tecnologia pioneira desenvolvida pela própria banca, que auxilia na administração de carteiras jurídicas e de todos os tipos de dados e documentos das emp"
- },
- {
-  "id": 12937063,
-  "titulo": "Analista Jurídico (Cadastro e Pré cadastro) - SEM OAB",
-  "empresa": "LBCA - Lee, Brock, Camargo Advogados",
-  "modalidade": "remote",
-  "cidade": "",
-  "uf": "",
-  "tipo": "vacancy_type_effective",
-  "publicada": "2026-11-24",
-  "prazo": "2026-12-04",
-  "link": "https://lbca.gupy.io/job/eyJqb2JJZCI6MTI5MzcwNjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
   "emails": [],
   "resumo": "A LBCA é um escritório full service, formado por profissionais com atuação multidisciplinar, presente nas mais diversas áreas de atividade jurídica empresarial no Brasil.Você já pensou em fazer parte de uma equipe que conta com uma plataforma de tecnologia pioneira desenvolvida pela própria banca, que auxilia na administração de carteiras jurídicas e de todos os tipos de dados e documentos das emp"
  }
