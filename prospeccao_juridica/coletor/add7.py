@@ -45,7 +45,7 @@ for r in rows:
     e = r['email'].lower(); dm = e.split('@')[1]
     if e in vistos:
         continue
-    if dm not in WEBMAIL and pordom.get(dm, 0) >= 2:
+    if dm not in WEBMAIL and pordom.get(dm, 0) >= int(os.environ.get('MAXDOM', '2')):
         continue
     vistos.add(e); pordom[dm] = pordom.get(dm, 0) + 1; uniq.append(r)
 print('linhas', antes, '| retiradas pela revisao', len(fora), '| unicas (max 2 por dominio de e-mail)', len(uniq), flush=True)
