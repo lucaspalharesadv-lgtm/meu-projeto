@@ -6,6 +6,14 @@
 
 
 
+## 28/12/2026
+
+**Falha na fonte: este radar não cobriu o período.** O radar_arom.py leu 0 matérias (20 a 28/12). A busca do Diário dos Municípios (AROM) também não devolve nada entre 03/12 e 27/12, nem para "contrato", e devolve normalmente resultados até 01/12. A página inicial mostra 02/12/2026 como data e o último PDF linkado é o de 01/12/2026, sem aviso de recesso ou mudança de endereço. Causa desconhecida.
+
+Correção: as rodadas de 14/12 e 21/12 ("nenhuma matéria") não valem como prova de que não houve edital; a de 07/12 só alcançou o fim de novembro e 01/12.
+
+Dativos: a busca não mostrou chamamento novo da OAB-RO nem do TJRO.
+
 ## 21/12/2026
 
 Diário Oficial dos Municípios de RO (13/12 a 21/12): nenhuma matéria encontrada no período. Sem indício de credenciamento, chamamento ou contratação de advogado ou assessoria jurídica.
