@@ -26,10 +26,14 @@ CTXHR = re.compile(r'curr[ií]cul|recursos humanos|\bRH\b|trabalhe conosco|vagas
 LAW = re.compile(r'advoga|advocacia', re.I)
 FREE = re.compile(r'@(gmail|hotmail|outlook|yahoo|uol|bol|terra|live|icloud)\.', re.I)
 GESTOR = re.compile(r'gerente|head|coordenador|diretor|supervisor|CEO|sócio|fundador|presidente', re.I)
-SAUDE = re.compile(r'saúde|clín|farm|odont|hospital|médic|psic|fisio', re.I)
-VAREJO = re.compile(r'varejo|loja|comercial|shopping|supermercado|retail', re.I)
+# Setores com alta demanda de HABILIDADE SOCIAL (foco Tainara)
+SOCIAL_ALTO = re.compile(r'atendimento|vendas|rh|recrutamento|customer success|call center|telemarketing|social media|redes sociais|hotel|turismo|hospitalidade|varejo|loja|comercial|retail|shopping|e-commerce|marketplace|agência', re.I)
+SOCIAL_MEDIO = re.compile(r'saúde|clín|farm|odont|hospital|estética|beleza|consultoria|imobiliário|seguros|banco|financeiro', re.I)
+
+SAUDE = re.compile(r'saúde|clín|farm|odont|hospital|médic|psic|fisio|estética|beleza', re.I)
+VAREJO = re.compile(r'varejo|loja|comercial|shopping|supermercado|retail|e-commerce|marketplace', re.I)
 TECH = re.compile(r'tecnolog|software|sistema|app|digital|web|programaç', re.I)
-SERVICOS = re.compile(r'serviço|consultoria|limpeza|manutençã|telemarketing|call center', re.I)
+SERVICOS = re.compile(r'serviço|consultoria|limpeza|manutençã|telemarketing|call center|hotel|turismo|hospeda', re.I)
 
 rows2 = []
 nsite = 0
@@ -70,16 +74,40 @@ for f in glob.glob(W + '/res2_*.jsonl'):
             if not own and not FREE.search(e) and t[0] > 1:
                 continue
             
+            titulo = r.get('title', '')
+            # Detecta se usa habilidade social
+            social_alto = SOCIAL_ALTO.search(titulo)
+            social_medio = SOCIAL_MEDIO.search(titulo)
+
+            # Setor com habilidade social = prioridade
+            if social_alto:
+                setor_boost = 0  # Máxima prioridade
+                setor = 'Atendimento/Vendas/RH'
+            elif SAUDE.search(titulo):
+                setor_boost = 1
+                setor = 'Saúde'
+            elif VAREJO.search(titulo):
+                setor_boost = 1
+                setor = 'Varejo/E-commerce'
+            elif social_medio:
+                setor_boost = 2
+                setor = 'Consultoria/Financeiro'
+            elif SERVICOS.search(titulo):
+                setor_boost = 2
+                setor = 'Serviços'
+            elif TECH.search(titulo):
+                setor_boost = 5
+                setor = 'Tech'
+            else:
+                setor_boost = 4
+                setor = 'Outros'
+
             rows2.append({
-                'nivel': t[0] if not is_ex else max(0, t[0]-1),  # Boost ex-empregadores
+                'nivel': (t[0] + setor_boost) if not is_ex else max(0, (t[0] + setor_boost)-1),
                 'tipo': t[1],
                 'email': e,
-                'empresa': r['title'][:100] if r.get('title') else '',
-                'setor': 'Saúde' if SAUDE.search(r.get('title','')) else
-                        'Varejo' if VAREJO.search(r.get('title','')) else
-                        'Tech' if TECH.search(r.get('title','')) else
-                        'Serviços' if SERVICOS.search(r.get('title','')) else
-                        'Outros',
+                'empresa': titulo[:100],
+                'setor': setor,
                 'ex_empregadora': 'SIM' if is_ex else '',
                 'area': r['cat'],
                 'site': r['site'],
