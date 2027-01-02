@@ -121,8 +121,8 @@ print(f'E-mails novos coletados: {len(rows2)}')
 rows2.sort(key=lambda x: (x['nivel'], not x['menciona_remoto']))
 
 # Exporta 10k
-out = csv.DictWriter(open('prospectos_10000_novos.csv','w',encoding='utf-8-sig'), 
-  fieldnames=['email','empresa','tipo','setor','ex_empregadora','menciona_remoto','site'])
+out = csv.DictWriter(open('prospectos_10000_novos.csv','w',encoding='utf-8-sig'),
+  fieldnames=['email','empresa','tipo','setor','ex_empregadora','menciona_remoto','site','area','nivel'])
 out.writeheader()
 for r in rows2[:10000]:
     out.writerow(r)
